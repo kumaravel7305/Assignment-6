@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        //1.Write a function to add two numbers.
+        function add(){
+        let a = 20;
+        let b = 10;
+        console.log("Addition of tow numbers : "+(a+b));}
+        add();
+
+
+
+        //2.Write a function expression to multiply two numbers.
+        function mul(){
+        let c = 20;
+        let d = 10;
+        console.log("Multiple of tow numbers : "+(c*d));}
+        mul();
+
+
+
+        //3.Write an arrow function to subtract two numbers.
+        const subtract = (a, b) => a - b;
+        console.log(subtract(10, 4));
+
+
+
+        //4.Write a function with parameters and return a value.
+        function div(n1,n2){
+            return n1/n2;
+        }
+        console.log(div(10,2));
+
+
+
+        //5.Demonstrate global vs local scope.
+        let global = "I am global";
+        function test() {
+            let local = "I am local";
+            
+            console.log(global);
+            console.log(local);
+        }
+        test();
+        console.log(global);
+        //console.log(local); not access
+
+
+
+        //6.Give example for call back Funciton
+        function hello(name, call) {
+            console.log("Hello " + name);
+            call();
+        }
+        
+        function how() {
+            console.log("How are you?");
+        }
+        hello("kumar", how);
+
+
+
+        //7.Give example for Function Closure
+        let count = 1;
+        console.log(count);
+        function closure1(){
+            count = 2
+            console.log(count);
+            function closure2(){
+                count = 3;
+                console.log(count);
+            }
+            closure2();
+        }
+        closure1();
+
+    </script>
+</body>
+</html>
